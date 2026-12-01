@@ -1,0 +1,44 @@
+{
+  "repo": "HP-200-300-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "HP 200 300",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP 200 300 (3 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "hp",
+    "200",
+    "300"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/HP/200 300/240 246 250 G6",
+      "slug": "hp-200-300-240-246-250-g6-efi",
+      "title_en": "HP 200 300 240 246 250 G6",
+      "folder": "HP-200-300-240-246-250-G6",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/200 300/240 250 G8",
+      "slug": "hp-200-300-240-250-g8-efi",
+      "title_en": "HP 200 300 240 250 G8",
+      "folder": "HP-200-300-240-250-G8",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/200 300/340 348 G7",
+      "slug": "hp-200-300-340-348-g7-efi",
+      "title_en": "HP 200 300 340 348 G7",
+      "folder": "HP-200-300-340-348-G7",
+      "version": "1.0.8"
+    }
+  ]
+}
