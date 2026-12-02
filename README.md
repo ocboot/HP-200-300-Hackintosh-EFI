@@ -17,9 +17,9 @@
 
 ## Supported Models
 
-- **HP 200 300 240 246 250 G6** — [EFI Download](https://github.com/ocboot/HP-200-300-Hackintosh-EFI/releases/download/latest/HP-200-300-240-246-250-G6-EFI.7z) · [Details](https://ocboot.com/hp-200-300-240-246-250-g6-efi/)
-- **HP 200 300 240 250 G8** — [EFI Download](https://github.com/ocboot/HP-200-300-Hackintosh-EFI/releases/download/latest/HP-200-300-240-250-G8-EFI.7z) · [Details](https://ocboot.com/hp-200-300-240-250-g8-efi/)
-- **HP 200 300 340 348 G7** — [EFI Download](https://github.com/ocboot/HP-200-300-Hackintosh-EFI/releases/download/latest/HP-200-300-340-348-G7-EFI.7z) · [Details](https://ocboot.com/hp-200-300-340-348-g7-efi/)
+- **HP 200 300 240 246 250 G6** — [EFI Download](https://github.com/ocboot/HP-200-300-Hackintosh-EFI/releases/download/latest/HP-200-300-240-246-250-G6-EFI.7z) · [Details](https://ocboot.com/hp-200-300-240-246-250-g6-hackintosh-efi/)
+- **HP 200 300 240 250 G8** — [EFI Download](https://github.com/ocboot/HP-200-300-Hackintosh-EFI/releases/download/latest/HP-200-300-240-250-G8-EFI.7z) · [Details](https://ocboot.com/hp-200-300-240-250-g8-hackintosh-efi/)
+- **HP 200 300 340 348 G7** — [EFI Download](https://github.com/ocboot/HP-200-300-Hackintosh-EFI/releases/download/latest/HP-200-300-340-348-G7-EFI.7z) · [Details](https://ocboot.com/hp-200-300-340-348-g7-hackintosh-efi/)
 
 ## Installation Guide
 
