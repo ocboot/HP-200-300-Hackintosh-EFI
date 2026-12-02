@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Laptop",
   "display_name": "HP 200 300",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP 200 300 (3 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for HP 200 300 Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
